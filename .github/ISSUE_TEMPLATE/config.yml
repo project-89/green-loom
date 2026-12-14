@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribute to an open mission
+    url: https://github.com/project-89/green-loom/issues?q=is%3Aissue%20is%3Aopen%20label%3Amission
+    about: Leave a comment on the mission to keep the evidence and credit together.
+  - name: Make a private introduction or offer support
+    url: https://greenloom.org/join
+    about: Use this route for personal contact or founding support. Keep private details off GitHub.

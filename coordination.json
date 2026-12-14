@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "repository": "project-89/green-loom",
+  "programme": "https://lattice.project89.org/",
+  "participation": "https://greenloom.org/join",
+  "agent_guide": "AGENTS.md",
+  "review_guide": "CONTRIBUTING.md",
+  "missions": "https://api.github.com/repos/project-89/green-loom/issues?state=open&labels=mission&per_page=100",
+  "review": "https://api.github.com/repos/project-89/green-loom/issues?state=open&labels=review&per_page=100",
+  "decisions": "https://api.github.com/repos/project-89/green-loom/issues?state=all&labels=decision&per_page=100",
+  "ignore_entries_with": "pull_request",
+  "history_field": "comments_url",
+  "publication_requires_consent": true,
+  "human_decision_required": true
+}

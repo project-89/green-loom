@@ -1,0 +1,26 @@
+name: Share a finding or a correction
+description: Report evidence, a question about a method or a result you could not reproduce.
+labels: ["review"]
+body:
+  - type: markdown
+    attributes:
+      value: If there is an open mission, reply there instead. Share only material cleared for publication. Leave out contact details, private links and sensitive locations.
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you observe and where?
+      description: Cite a page, commit, public source or reproducible comparison. Explain what you checked yourself and any agent help.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What is still uncertain, and what would you check next?
+      description: A null result or a specific missing control is welcome.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Optional public credit
+      description: Give a handle or alias if you want a credit line. The posting account is visible on GitHub.

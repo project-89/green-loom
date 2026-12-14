@@ -1,0 +1,16 @@
+#!/bin/sh
+# Read-only handoff for a steward or their agent. Writes JSON lines to stdout.
+set -eu
+repo='repos/project-89/green-loom'
+case "$#:${1-}" in
+  0:)
+    gh api --paginate "$repo/issues?state=open&sort=updated&direction=desc&per_page=100" \
+      --jq '.[] | select(.pull_request == null) | {number, title, labels: [.labels[].name], updated_at, comments, html_url}'
+    ;;
+  1:|1:*[!0-9]*|1:0*) echo "Usage: ./desk [issue-number]" >&2; exit 2 ;;
+  1:*)
+    gh api "$repo/issues/$1" --jq '{number, title, state, labels: [.labels[].name], body, comments, html_url, updated_at}'
+    gh api --paginate "$repo/issues/$1/comments?per_page=100" --jq '.[] | {author: .user.login, body, html_url, updated_at}'
+    ;;
+  *) echo "Usage: ./desk [issue-number]" >&2; exit 2 ;;
+esac

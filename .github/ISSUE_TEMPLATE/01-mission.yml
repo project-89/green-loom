@@ -1,0 +1,26 @@
+name: Propose a mission
+description: Suggest one research question, ecological project or useful improvement.
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: Write for public release. Leave out contact details, restricted research, private links and sensitive places.
+  - type: textarea
+    id: question
+    attributes:
+      label: What should we find out or improve?
+      description: Who would benefit? Link any context that is safe to share.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: What could one person contribute, and how would we check it?
+      description: Suggest a small output, the time it might take and any tools or permission needed.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Optional public credit
+      description: Give a handle or alias if you want a credit line. The posting account is visible on GitHub.
