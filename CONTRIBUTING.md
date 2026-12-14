@@ -21,6 +21,12 @@ For a code or paper change, follow the relevant research repository's contributi
 
 Start with [items awaiting review](https://github.com/project-89/green-loom/issues?q=is%3Aissue%20is%3Aopen%20label%3Areview), then check recent comments on open missions. The issue history is the handoff between stewards. Keep one record per question.
 
+On the [mission board](https://github.com/orgs/project-89/projects/6), add the original Green Loom issue once its scope is clear. Use only public issues from this repository. New proposals and comments still arrive in Issues. Avoid copying a submission into a separate card.
+
+- **Open** — Anyone can start. Move the card to **In progress** when a contributor says they have begun.
+- **In review** — Move the card here when evidence arrives and apply the `review` label on the issue.
+- **Decided** — Record the human decision and credit on the issue before closing it. Moving a card to this column can close the issue automatically. If new evidence reopens it, update the card too.
+
 1. **Scope** — Check for duplicates, a verifiable output, a time estimate and a safe way to participate. For a ready proposal, replace `proposal` with `mission`. Add `research` or `ecology` where relevant. Use `good first issue` when a newcomer can really start.
 2. **Review** — Add `review` when work arrives. Check the cited source. Ask a subject specialist to verify any scientific change. If no reviewer is available, say which check remains open. A submission can be acknowledged while a scientific question remains unresolved.
 3. **Decide** — A human maintainer posts the short record below. Credit the contribution in its own right, including a careful negative finding. Remove `review` after disposition. Apply `decision` and close when the question is resolved or explicitly deferred. Link a follow-up if one is warranted.

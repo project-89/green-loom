@@ -1,6 +1,7 @@
 {
   "version": 1,
   "repository": "project-89/green-loom",
+  "mission_board": "https://github.com/orgs/project-89/projects/6",
   "programme": "https://lattice.project89.org/",
   "participation": "https://greenloom.org/join",
   "agent_guide": "AGENTS.md",
